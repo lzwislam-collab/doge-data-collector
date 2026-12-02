@@ -4,10 +4,10 @@
 
 独立版本：DOGE_PLUS_EVIDENCE_V1_0_20261012；系统登记：registered_evidence_only；数据：data/plus_evidence_v1_0。
 旧SPOT_PLUS_v0.1、V1诊断、冻结V2及预发行补充记录分别保留。旧收益/胜率不升级或合并为本版本成绩。
-报告统一观察时点UTC：2026-12-01T12:50:56.320433+00:00；各来源原始截止仍分别列示。
-来源版本清单：[data/plus_evidence_v1_0/sources/manifests/20261201T125057780953Z_004822fda66a4494b7a0a17d53a3c76e.json](../data/plus_evidence_v1_0/sources/manifests/20261201T125057780953Z_004822fda66a4494b7a0a17d53a3c76e.json)。
+报告统一观察时点UTC：2026-12-02T00:22:32.570658+00:00；各来源原始截止仍分别列示。
+来源版本清单：[data/plus_evidence_v1_0/sources/manifests/20261202T002232571140Z_dea01e25885544b8a825eb1d83a4c178.json](../data/plus_evidence_v1_0/sources/manifests/20261202T002232571140Z_dea01e25885544b8a825eb1d83a4c178.json)。
 外部保留验证：NOT_CONFIGURED；independent_retention_verified=False。
-公开后盘口采样：blocked；错误：ValueError: forecast evidence changed。
+公开后盘口采样：not_requested_daily_snapshot_only；错误：无。
 
 已修复证据记录能力：首次可用时点及版本归档、公开后盘口深度、VWAP纸面估值及采样路径缺口、独立30天可靠性统计。
 实际新增预测或报价须严格晚于补充层启用与预测公开时点；历史缺失不补造。迟到记录显示排除/漏采，不改原预测。
