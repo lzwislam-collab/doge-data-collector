@@ -1,9 +1,10 @@
 {
   "schema_version": 4,
-  "audited_at_utc": "2026-12-03T16:05:24.422396+00:00",
+  "audited_at_utc": "2026-12-03T17:23:55.407308+00:00",
   "status": "blocked",
   "critical_failures": [
     "market",
+    "liquidations_okx",
     "liquidity",
     "whale_confirmed_blocks"
   ],
@@ -12,7 +13,8 @@
     "onchain_daily_activity",
     "okx_por_balances_optional",
     "bybit_liquidations_optional",
-    "binance_liquidations_optional"
+    "binance_liquidations_optional",
+    "hourly_research"
   ],
   "sources": {
     "market": {
@@ -21,9 +23,9 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 4.702,
+      "age_hours": 6.01,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 4.7 h"
+      "error": "stale/clock-skewed: 6.01 h"
     },
     "onchain": {
       "source_file": "data/onchain/latest.json",
@@ -31,7 +33,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 17.236,
+      "age_hours": 18.544,
       "state": "ok"
     },
     "liquidations_okx": {
@@ -40,10 +42,9 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 2.77,
-      "raw_evidence_files_verified": 2,
-      "observation_window_complete": true,
-      "state": "ok_coverage_limited"
+      "age_hours": 4.079,
+      "state": "stale_or_failed",
+      "error": "stale/clock-skewed: 4.08 h"
     },
     "liquidity": {
       "source_file": "data/liquidity/latest.json",
@@ -51,9 +52,9 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 4.682,
+      "age_hours": 5.99,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 4.68 h"
+      "error": "stale/clock-skewed: 5.99 h"
     },
     "etf": {
       "source_file": "data/etf/latest.json",
@@ -61,7 +62,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 0.005,
+      "age_hours": 1.314,
       "state": "ok"
     },
     "macro": {
@@ -70,7 +71,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 26.93,
+      "age_hours": 0.005,
       "state": "ok"
     },
     "whale_sse_optional": {
@@ -79,9 +80,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1184.017,
+      "age_hours": 1185.326,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1184.02 h"
+      "error": "stale/clock-skewed: 1185.33 h"
     },
     "whale_confirmed_blocks": {
       "source_file": "data/whales_blocks/latest.json",
@@ -89,9 +90,9 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 23.156,
+      "age_hours": 24.465,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 23.16 h"
+      "error": "stale/clock-skewed: 24.47 h"
     },
     "onchain_daily_activity": {
       "source_file": "data/onchain/metrics_latest.json",
@@ -99,9 +100,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1190.022,
+      "age_hours": 1191.33,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1190.02 h"
+      "error": "stale/clock-skewed: 1191.33 h"
     },
     "okx_por_balances_optional": {
       "source_file": "data/okx_address_balances/latest.json",
@@ -109,9 +110,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1184.465,
+      "age_hours": 1185.774,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1184.47 h"
+      "error": "stale/clock-skewed: 1185.77 h"
     },
     "bybit_liquidations_optional": {
       "source_file": "data/bybit_liquidations/latest.json",
@@ -119,9 +120,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1184.017,
+      "age_hours": 1185.326,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1184.02 h"
+      "error": "stale/clock-skewed: 1185.33 h"
     },
     "binance_liquidations_optional": {
       "source_file": "data/binance_liquidations/latest.json",
@@ -129,16 +130,14 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1184.017,
+      "age_hours": 1185.325,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1184.02 h"
+      "error": "stale/clock-skewed: 1185.33 h"
     },
     "hourly_research": {
-      "state": "ok_coverage_limited",
-      "last_candle_utc": "2026-12-03T14:00:00+00:00",
-      "candle_start_age_hours": 2.09,
-      "historical_backfill_complete": true,
-      "required": false
+      "state": "stale_or_failed",
+      "required": false,
+      "error": "hourly incomplete/stale 3.4 h"
     },
     "stage2_csv_quality": {
       "state": "ok",
@@ -518,20 +517,20 @@
       "state": "ok",
       "checks": {
         "fred_macro": {
-          "rows": 34493,
+          "rows": 34496,
           "series": {
             "CPIAUCSL": 957,
             "CPILFESL": 837,
-            "DFEDTARL": 6561,
-            "DFEDTARU": 6561,
-            "DGS10": 16212,
+            "DFEDTARL": 6562,
+            "DFEDTARU": 6562,
+            "DGS10": 16213,
             "PAYEMS": 1054,
             "PPIACO": 1366,
             "UNRATE": 945
           },
           "revisions": 10,
           "duplicates": 0,
-          "historic_observations_first_seen_after_observation": 34441,
+          "historic_observations_first_seen_after_observation": 34442,
           "historical_release_vintages_verified": false,
           "observation_dates_as_publication_dates_allowed": false,
           "state": "ok"
