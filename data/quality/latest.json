@@ -1,9 +1,8 @@
 {
   "schema_version": 4,
-  "audited_at_utc": "2026-12-05T03:03:53.553401+00:00",
+  "audited_at_utc": "2026-12-05T06:59:31.032820+00:00",
   "status": "blocked",
   "critical_failures": [
-    "market",
     "liquidity",
     "whale_confirmed_blocks"
   ],
@@ -12,8 +11,7 @@
     "onchain_daily_activity",
     "okx_por_balances_optional",
     "bybit_liquidations_optional",
-    "binance_liquidations_optional",
-    "hourly_research"
+    "binance_liquidations_optional"
   ],
   "sources": {
     "market": {
@@ -22,9 +20,8 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 3.196,
-      "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 3.2 h"
+      "age_hours": 1.18,
+      "state": "ok"
     },
     "onchain": {
       "source_file": "data/onchain/latest.json",
@@ -32,7 +29,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 24.98,
+      "age_hours": 28.907,
       "state": "ok"
     },
     "liquidations_okx": {
@@ -41,7 +38,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 2.996,
+      "age_hours": 0.006,
       "raw_evidence_files_verified": 2,
       "observation_window_complete": true,
       "state": "ok_coverage_limited"
@@ -52,9 +49,9 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 3.215,
+      "age_hours": 7.142,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 3.21 h"
+      "error": "stale/clock-skewed: 7.14 h"
     },
     "etf": {
       "source_file": "data/etf/latest.json",
@@ -62,7 +59,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 0.004,
+      "age_hours": 3.931,
       "state": "ok"
     },
     "macro": {
@@ -71,7 +68,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 4.418,
+      "age_hours": 8.345,
       "state": "ok"
     },
     "whale_sse_optional": {
@@ -80,9 +77,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1218.992,
+      "age_hours": 1222.919,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1218.99 h"
+      "error": "stale/clock-skewed: 1222.92 h"
     },
     "whale_confirmed_blocks": {
       "source_file": "data/whales_blocks/latest.json",
@@ -90,9 +87,9 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1.563,
+      "age_hours": 5.49,
       "state": "stale_or_failed",
-      "error": "whale block scanner unfinished or error"
+      "error": "stale/clock-skewed: 5.49 h"
     },
     "onchain_daily_activity": {
       "source_file": "data/onchain/metrics_latest.json",
@@ -100,9 +97,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1224.997,
+      "age_hours": 1228.924,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1225.0 h"
+      "error": "stale/clock-skewed: 1228.92 h"
     },
     "okx_por_balances_optional": {
       "source_file": "data/okx_address_balances/latest.json",
@@ -110,9 +107,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1219.44,
+      "age_hours": 1223.367,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1219.44 h"
+      "error": "stale/clock-skewed: 1223.37 h"
     },
     "bybit_liquidations_optional": {
       "source_file": "data/bybit_liquidations/latest.json",
@@ -120,9 +117,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1218.992,
+      "age_hours": 1222.919,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1218.99 h"
+      "error": "stale/clock-skewed: 1222.92 h"
     },
     "binance_liquidations_optional": {
       "source_file": "data/binance_liquidations/latest.json",
@@ -130,14 +127,16 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1218.991,
+      "age_hours": 1222.918,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1218.99 h"
+      "error": "stale/clock-skewed: 1222.92 h"
     },
     "hourly_research": {
-      "state": "stale_or_failed",
-      "required": false,
-      "error": "hourly incomplete/stale 4.06 h"
+      "state": "ok_coverage_limited",
+      "last_candle_utc": "2026-12-05T04:00:00+00:00",
+      "candle_start_age_hours": 2.992,
+      "historical_backfill_complete": true,
+      "required": false
     },
     "stage2_csv_quality": {
       "state": "ok",
@@ -145,12 +144,12 @@
         "liquidations_okx": {
           "file": "data/liquidations/events.csv",
           "status": "ok",
-          "rows": 258,
+          "rows": 274,
           "duplicates": 0,
           "invalid_timestamps": 0,
           "unsorted_timestamps": 0,
           "issues": [],
-          "delayed_notifications": 29,
+          "delayed_notifications": 45,
           "late_events": [
             {
               "event_key": "1791815930453|sell|long|6.65|0.08474",
@@ -433,11 +432,171 @@
               "provider_event_clock_independently_verified": false
             },
             {
+              "event_key": "1796423946793|sell|long|20.87|0.05197",
+              "event_ts_ms": 1796423946793,
+              "received_at_utc": "2026-12-05T06:53:57.428722+00:00",
+              "delay_seconds": 29690.636,
+              "usable_from_utc": "2026-12-05T06:53:57.428722+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424008646|sell|long|0.16|0.05191",
+              "event_ts_ms": 1796424008646,
+              "received_at_utc": "2026-12-05T06:55:02.999478+00:00",
+              "delay_seconds": 29694.353,
+              "usable_from_utc": "2026-12-05T06:55:02.999478+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424018697|sell|long|180|0.05184",
+              "event_ts_ms": 1796424018697,
+              "received_at_utc": "2026-12-05T06:55:14.016127+00:00",
+              "delay_seconds": 29695.319,
+              "usable_from_utc": "2026-12-05T06:55:14.016127+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424019640|sell|long|2.51|0.05182",
+              "event_ts_ms": 1796424019640,
+              "received_at_utc": "2026-12-05T06:55:16.155487+00:00",
+              "delay_seconds": 29696.515,
+              "usable_from_utc": "2026-12-05T06:55:16.155487+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424021790|sell|long|11.48|0.05177",
+              "event_ts_ms": 1796424021790,
+              "received_at_utc": "2026-12-05T06:55:18.358177+00:00",
+              "delay_seconds": 29696.568,
+              "usable_from_utc": "2026-12-05T06:55:18.358177+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424022158|sell|long|125.39|0.05176",
+              "event_ts_ms": 1796424022158,
+              "received_at_utc": "2026-12-05T06:55:18.361450+00:00",
+              "delay_seconds": 29696.203,
+              "usable_from_utc": "2026-12-05T06:55:18.361450+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424023285|sell|long|5.72|0.05174",
+              "event_ts_ms": 1796424023285,
+              "received_at_utc": "2026-12-05T06:55:20.553224+00:00",
+              "delay_seconds": 29697.268,
+              "usable_from_utc": "2026-12-05T06:55:20.553224+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424024613|sell|long|6.2|0.05152",
+              "event_ts_ms": 1796424024613,
+              "received_at_utc": "2026-12-05T06:55:23.835406+00:00",
+              "delay_seconds": 29699.222,
+              "usable_from_utc": "2026-12-05T06:55:23.835406+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424026504|sell|long|18|0.05145",
+              "event_ts_ms": 1796424026504,
+              "received_at_utc": "2026-12-05T06:55:27.172422+00:00",
+              "delay_seconds": 29700.668,
+              "usable_from_utc": "2026-12-05T06:55:27.172422+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424029633|sell|long|19.22|0.05128",
+              "event_ts_ms": 1796424029633,
+              "received_at_utc": "2026-12-05T06:55:34.723294+00:00",
+              "delay_seconds": 29705.09,
+              "usable_from_utc": "2026-12-05T06:55:34.723294+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424030115|sell|long|80|0.05127",
+              "event_ts_ms": 1796424030115,
+              "received_at_utc": "2026-12-05T06:55:34.868973+00:00",
+              "delay_seconds": 29704.754,
+              "usable_from_utc": "2026-12-05T06:55:34.868973+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796424037562|sell|long|11.83|0.05117",
+              "event_ts_ms": 1796424037562,
+              "received_at_utc": "2026-12-05T06:55:48.055516+00:00",
+              "delay_seconds": 29710.494,
+              "usable_from_utc": "2026-12-05T06:55:48.055516+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796426241353|buy|short|1.79|0.04705",
+              "event_ts_ms": 1796426241353,
+              "received_at_utc": "2026-12-05T06:59:07.214676+00:00",
+              "delay_seconds": 27705.862,
+              "usable_from_utc": "2026-12-05T06:59:07.214676+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796426242127|buy|short|0.75|0.04713",
+              "event_ts_ms": 1796426242127,
+              "received_at_utc": "2026-12-05T06:56:04.359703+00:00",
+              "delay_seconds": 27522.233,
+              "usable_from_utc": "2026-12-05T06:56:04.359703+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
               "event_key": "1796428130523|sell|long|0.72|0.04667",
               "event_ts_ms": 1796428130523,
               "received_at_utc": "2026-12-04T23:59:44.156987+00:00",
               "delay_seconds": 653.634,
               "usable_from_utc": "2026-12-04T23:59:44.156987+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796428976448|sell|long|4.59|0.04633",
+              "event_ts_ms": 1796428976448,
+              "received_at_utc": "2026-12-05T06:59:00.125433+00:00",
+              "delay_seconds": 24963.677,
+              "usable_from_utc": "2026-12-05T06:59:00.125433+00:00",
+              "historical_event_time_feature_allowed": false,
+              "disposition": "late_notification_quarantine_for_event_time_features",
+              "provider_event_clock_independently_verified": false
+            },
+            {
+              "event_key": "1796429607971|sell|long|0.12|0.04589",
+              "event_ts_ms": 1796429607971,
+              "received_at_utc": "2026-12-05T06:55:59.502947+00:00",
+              "delay_seconds": 24151.532,
+              "usable_from_utc": "2026-12-05T06:55:59.502947+00:00",
               "historical_event_time_feature_allowed": false,
               "disposition": "late_notification_quarantine_for_event_time_features",
               "provider_event_clock_independently_verified": false
