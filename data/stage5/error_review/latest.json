@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at_utc": "2026-12-06T03:16:09.714248+00:00",
+  "generated_at_utc": "2026-12-06T04:51:52.828844+00:00",
   "source": "Immutable DOGE V4.2 registered forecasts + official scored ticker and independent confirmed-1m scores",
   "study_effective_from_utc": "2026-10-12T00:00:00+00:00",
   "track_definitions": {
     "original_ticker": "only genuine quote in [target,target+25m]",
     "confirmed_1m_close": "separate first fully confirmed minute close after target, never exact quote"
   },
-  "registered": 1510,
-  "original_quote_score_rows": 1478,
+  "registered": 1512,
+  "original_quote_score_rows": 1479,
   "source_sha256": {
-    "forecast_registry": "7d1a35988430cd0da56726484d3003fcae4ba9d437cb1bd1b361446f0d6c753c",
-    "original_quote_scores": "bacd40d56612061f317dd44d9cb3a4427806536bff1b2dbdd2f436bc431e5a30",
-    "independent_minute_scores": "aad374df01f94e87744d3cc2059bbfc07c4f9cb559475f100c2edfb9888414a7"
+    "forecast_registry": "a97187e22b9840c5a7bee7e3b6147bdc5ec1f5f9010fb981a9805b5dbd11f7da",
+    "original_quote_scores": "4c5989b77641704304638366ed360fb11f877ce2ab23bb1b34707692f38109e4",
+    "independent_minute_scores": "55137411205ea0d5e1452208a47b8baad29bb344aba26e4aa64e4cd3b2127744"
   },
-  "independent_minute_score_rows": 1421,
+  "independent_minute_score_rows": 1422,
   "cohort_statistics": {
     "original_ticker_1h_pre_freeze_diagnostic": {
       "registered": 21,
@@ -41,11 +41,11 @@
       }
     },
     "original_ticker_1h_preregistered_forward": {
-      "registered": 700,
+      "registered": 701,
       "scored": 406,
       "correct": 225,
       "wrong": 181,
-      "unscorable": 293,
+      "unscorable": 294,
       "pending": 1,
       "awaiting_or_overdue": 0,
       "accuracy_pct": 55.42,
@@ -90,12 +90,12 @@
       }
     },
     "original_ticker_24h_preregistered_forward": {
-      "registered": 700,
+      "registered": 701,
       "scored": 362,
       "correct": 192,
       "wrong": 170,
       "unscorable": 327,
-      "pending": 11,
+      "pending": 12,
       "awaiting_or_overdue": 0,
       "accuracy_pct": 53.04,
       "by_prediction_direction": {
@@ -231,17 +231,17 @@
       }
     },
     "confirmed_1m_close_1h_preregistered_forward": {
-      "registered": 700,
-      "scored": 693,
-      "correct": 386,
+      "registered": 701,
+      "scored": 694,
+      "correct": 387,
       "wrong": 307,
       "unscorable": 0,
       "pending": 1,
       "awaiting_or_overdue": 6,
-      "accuracy_pct": 55.7,
+      "accuracy_pct": 55.76,
       "by_prediction_direction": {
         "UP": {
-          "scored": 348,
+          "scored": 349,
           "wrong": 151
         },
         "DOWN": {
@@ -280,12 +280,12 @@
       }
     },
     "confirmed_1m_close_24h_preregistered_forward": {
-      "registered": 700,
+      "registered": 701,
       "scored": 686,
       "correct": 369,
       "wrong": 317,
       "unscorable": 0,
-      "pending": 11,
+      "pending": 12,
       "awaiting_or_overdue": 3,
       "accuracy_pct": 53.79,
       "by_prediction_direction": {
@@ -391,24 +391,6 @@
     }
   },
   "errors_and_coverage_examples": [
-    {
-      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796126400000_24h",
-      "cohort": "preregistered_forward",
-      "track": "original_ticker",
-      "horizon_hours": 24,
-      "issued_at_utc": "2026-12-01T13:01:56.477482+00:00",
-      "target_utc": "2026-12-02T13:01:56.477482+00:00",
-      "predicted_direction": "DOWN",
-      "outcome_direction": null,
-      "status": "unscorable",
-      "category": "observation_coverage_failure",
-      "explanatory_factors": [
-        "target_ticker_not_observed_within_25min"
-      ],
-      "context": null,
-      "classification_certainty": "observed_result_only_no_causal_attribution",
-      "model_revision_authorized": false
-    },
     {
       "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796198400000_24h",
       "cohort": "preregistered_forward",
@@ -1240,6 +1222,24 @@
       "context": null,
       "classification_certainty": "observed_result_only_no_causal_attribution",
       "model_revision_authorized": false
+    },
+    {
+      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796522400000_1h",
+      "cohort": "preregistered_forward",
+      "track": "original_ticker",
+      "horizon_hours": 1,
+      "issued_at_utc": "2026-12-06T03:00:31.861904+00:00",
+      "target_utc": "2026-12-06T04:00:31.861904+00:00",
+      "predicted_direction": "UP",
+      "outcome_direction": null,
+      "status": "unscorable",
+      "category": "observation_coverage_failure",
+      "explanatory_factors": [
+        "target_ticker_not_observed_within_25min"
+      ],
+      "context": null,
+      "classification_certainty": "observed_result_only_no_causal_attribution",
+      "model_revision_authorized": false
     }
   ],
   "minute_wrong_diagnostic_examples": [
@@ -1789,15 +1789,6 @@
   ],
   "24h_watch": [
     {
-      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796425200000_24h",
-      "issued_at_utc": "2026-12-05T00:19:09.477933+00:00",
-      "target_utc": "2026-12-06T00:19:09.477933+00:00",
-      "original_direction": "UP",
-      "reference_price": 0.04615,
-      "status": "score_recorded",
-      "do_not_change_original_forecast": true
-    },
-    {
       "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796443200000_24h",
       "issued_at_utc": "2026-12-05T05:03:23.133355+00:00",
       "target_utc": "2026-12-06T05:03:23.133355+00:00",
@@ -1893,6 +1884,15 @@
       "target_utc": "2026-12-07T03:00:31.861904+00:00",
       "original_direction": "UP",
       "reference_price": 0.04502,
+      "status": "pending",
+      "do_not_change_original_forecast": true
+    },
+    {
+      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796526000000_24h",
+      "issued_at_utc": "2026-12-06T04:27:43.963189+00:00",
+      "target_utc": "2026-12-07T04:27:43.963189+00:00",
+      "original_direction": "DOWN",
+      "reference_price": 0.04547,
       "status": "pending",
       "do_not_change_original_forecast": true
     }
