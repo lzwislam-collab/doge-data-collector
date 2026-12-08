@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "audited_at_utc": "2026-12-08T21:05:22.195669+00:00",
-  "input_head": "0af752db0864bd51fd7804d17e0671b5e3b31350",
+  "audited_at_utc": "2026-12-08T22:21:09.236687+00:00",
+  "input_head": "6e819b1dca61bc97181c51f21cb2f00701302a82",
   "scope": "supplementary strict P0 operational monitor; does not replace frozen V2 scores",
   "frozen_protocol_id": "DOGE_FORWARD_RAW_QUOTE_BOUND_V2_20261012_0200",
   "frozen_implementation_verified": true,
   "official_frozen_v2_issuance": {
     "1h": {
-      "expected": 1387,
-      "issued": 724,
+      "expected": 1388,
+      "issued": 725,
       "missing": 663,
-      "coverage_pct": 52.19899062725307,
+      "coverage_pct": 52.23342939481268,
       "window_minutes": 45
     },
     "24h": {
@@ -25,18 +25,10 @@
   "rolling_7d": {
     "1h": {
       "expected": 168,
-      "issued": 51,
-      "missing": 117,
-      "coverage_pct": 30.357142857142858,
+      "issued": 52,
+      "missing": 116,
+      "coverage_pct": 30.952380952380953,
       "slots": [
-        {
-          "slot_start_utc": "2026-12-01T21:00:00+00:00",
-          "deadline_utc": "2026-12-01T21:45:00+00:00",
-          "status": "no_workflow_run",
-          "forecast_ids": [],
-          "run_ids": [],
-          "runs": []
-        },
         {
           "slot_start_utc": "2026-12-01T22:00:00+00:00",
           "deadline_utc": "2026-12-01T22:45:00+00:00",
@@ -1747,14 +1739,24 @@
             {
               "id": 48153710532,
               "event": "workflow_dispatch",
-              "conclusion": null,
+              "conclusion": "cancelled",
               "created_at": "2026-12-08T20:26:05Z"
             }
           ]
+        },
+        {
+          "slot_start_utc": "2026-12-08T21:00:00+00:00",
+          "deadline_utc": "2026-12-08T21:45:00+00:00",
+          "status": "verified_issued",
+          "forecast_ids": [
+            "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796760000000_1h"
+          ],
+          "run_ids": [],
+          "runs": []
         }
       ],
-      "target_due": 50,
-      "target_scored": 17,
+      "target_due": 51,
+      "target_scored": 18,
       "target_missing": 33,
       "target_missing_ids": [
         "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796205600000_1h",
@@ -1791,7 +1793,7 @@
         "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796713200000_1h",
         "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796731200000_1h"
       ],
-      "target_coverage_pct": 34.0,
+      "target_coverage_pct": 35.294117647058826,
       "seven_full_days_observed": true,
       "rolling_window_hours": 168,
       "full_window_observed": true,
@@ -2156,16 +2158,6 @@
       "missing": 425,
       "coverage_pct": 40.97222222222222,
       "slots": [
-        {
-          "slot_start_utc": "2026-11-08T21:00:00+00:00",
-          "deadline_utc": "2026-11-08T21:45:00+00:00",
-          "status": "verified_issued",
-          "forecast_ids": [
-            "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1794168000000_1h"
-          ],
-          "run_ids": [],
-          "runs": []
-        },
         {
           "slot_start_utc": "2026-11-08T22:00:00+00:00",
           "deadline_utc": "2026-11-08T22:45:00+00:00",
@@ -10286,17 +10278,26 @@
             {
               "id": 48153710532,
               "event": "workflow_dispatch",
-              "conclusion": null,
+              "conclusion": "cancelled",
               "created_at": "2026-12-08T20:26:05Z"
             }
           ]
+        },
+        {
+          "slot_start_utc": "2026-12-08T21:00:00+00:00",
+          "deadline_utc": "2026-12-08T21:45:00+00:00",
+          "status": "verified_issued",
+          "forecast_ids": [
+            "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796760000000_1h"
+          ],
+          "run_ids": [],
+          "runs": []
         }
       ],
       "target_due": 295,
-      "target_scored": 131,
-      "target_missing": 164,
+      "target_scored": 132,
+      "target_missing": 163,
       "target_missing_ids": [
-        "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1794168000000_1h",
         "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1794175200000_1h",
         "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1794186000000_1h",
         "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1794189600000_1h",
@@ -10461,7 +10462,7 @@
         "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796713200000_1h",
         "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796731200000_1h"
       ],
-      "target_coverage_pct": 44.40677966101695,
+      "target_coverage_pct": 44.74576271186441,
       "seven_full_days_observed": true,
       "rolling_window_hours": 720,
       "full_window_observed": true,
@@ -36754,6 +36755,70 @@
         "commit_sha": "329fa259ad01fca1b4e4f5a539c22246197e37c5",
         "committed_at_utc": "2026-12-08T20:37:19+00:00"
       }
+    },
+    "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796760000000_1h": {
+      "issued_at_utc": "2026-12-08T21:33:34.076582+00:00",
+      "source_quote_utc": "2026-12-08T21:33:33.770000+00:00",
+      "quote_id": "695f5704c78602006873c7248557bbcbbc2021bb0ac3ee160f5990332e2efeff",
+      "publication": {
+        "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796760000000_1h",
+        "run_id": "48167283789",
+        "observed_public_utc": "2026-12-08T21:37:21+00:00",
+        "head_sha": "dceeb1e2ee127293012dc8a87413584d944dae27",
+        "run_url": "https://github.com/lzwislam-collab/doge-data-collector/actions/runs/48167283789"
+      },
+      "commit": {
+        "commit_sha": "15625cd7f7f67fd60229089deb6e7d2fb5df5623",
+        "committed_at_utc": "2026-12-08T21:35:40+00:00"
+      }
+    },
+    "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796760000000_24h": {
+      "issued_at_utc": "2026-12-08T21:33:34.076582+00:00",
+      "source_quote_utc": "2026-12-08T21:33:33.770000+00:00",
+      "quote_id": "695f5704c78602006873c7248557bbcbbc2021bb0ac3ee160f5990332e2efeff",
+      "publication": {
+        "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796760000000_24h",
+        "run_id": "48167283789",
+        "observed_public_utc": "2026-12-08T21:37:21+00:00",
+        "head_sha": "dceeb1e2ee127293012dc8a87413584d944dae27",
+        "run_url": "https://github.com/lzwislam-collab/doge-data-collector/actions/runs/48167283789"
+      },
+      "commit": {
+        "commit_sha": "15625cd7f7f67fd60229089deb6e7d2fb5df5623",
+        "committed_at_utc": "2026-12-08T21:35:40+00:00"
+      }
+    },
+    "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796763600000_1h": {
+      "issued_at_utc": "2026-12-08T22:15:18.538634+00:00",
+      "source_quote_utc": "2026-12-08T22:15:17.075000+00:00",
+      "quote_id": "6f817e34f8435f4071d12c0e4dde2809adb43ea50f86e0db7bdec9221a060b8a",
+      "publication": {
+        "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796763600000_1h",
+        "run_id": "48174963055",
+        "observed_public_utc": "2026-12-08T22:18:38+00:00",
+        "head_sha": "6e819b1dca61bc97181c51f21cb2f00701302a82",
+        "run_url": "https://github.com/lzwislam-collab/doge-data-collector/actions/runs/48174963055"
+      },
+      "commit": {
+        "commit_sha": "6e819b1dca61bc97181c51f21cb2f00701302a82",
+        "committed_at_utc": "2026-12-08T22:17:11+00:00"
+      }
+    },
+    "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796763600000_24h": {
+      "issued_at_utc": "2026-12-08T22:15:18.538634+00:00",
+      "source_quote_utc": "2026-12-08T22:15:17.075000+00:00",
+      "quote_id": "6f817e34f8435f4071d12c0e4dde2809adb43ea50f86e0db7bdec9221a060b8a",
+      "publication": {
+        "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1796763600000_24h",
+        "run_id": "48174963055",
+        "observed_public_utc": "2026-12-08T22:18:38+00:00",
+        "head_sha": "6e819b1dca61bc97181c51f21cb2f00701302a82",
+        "run_url": "https://github.com/lzwislam-collab/doge-data-collector/actions/runs/48174963055"
+      },
+      "commit": {
+        "commit_sha": "6e819b1dca61bc97181c51f21cb2f00701302a82",
+        "committed_at_utc": "2026-12-08T22:17:11+00:00"
+      }
     }
   },
   "rejected_evidence": {
@@ -36768,25 +36833,25 @@
   },
   "hourly_source": {
     "DOGE-USDT": {
-      "hours": 28011,
+      "hours": 28012,
       "earliest_utc": "2023-09-28T18:00:00+00:00",
-      "last_confirmed_start_utc": "2026-12-08T20:00:00+00:00",
+      "last_confirmed_start_utc": "2026-12-08T21:00:00+00:00",
       "missing_hours_between_endpoints": 0,
-      "feature_age_minutes": 5.37
+      "feature_age_minutes": 21.15
     },
     "BTC-USDT": {
-      "hours": 28011,
+      "hours": 28012,
       "earliest_utc": "2023-09-28T18:00:00+00:00",
-      "last_confirmed_start_utc": "2026-12-08T20:00:00+00:00",
+      "last_confirmed_start_utc": "2026-12-08T21:00:00+00:00",
       "missing_hours_between_endpoints": 0,
-      "feature_age_minutes": 5.37
+      "feature_age_minutes": 21.15
     },
     "ETH-USDT": {
-      "hours": 28011,
+      "hours": 28012,
       "earliest_utc": "2023-09-28T18:00:00+00:00",
-      "last_confirmed_start_utc": "2026-12-08T20:00:00+00:00",
+      "last_confirmed_start_utc": "2026-12-08T21:00:00+00:00",
       "missing_hours_between_endpoints": 0,
-      "feature_age_minutes": 5.37
+      "feature_age_minutes": 21.15
     }
   },
   "monitor_code_sha256": "e888e184f970c3b400004c5e7f642c91c2467df165cfd02ce7b978a9ad2ea19a",
