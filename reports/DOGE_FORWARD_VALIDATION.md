@@ -1,12 +1,12 @@
 # DOGE 前瞻验证与现货纸面收益
 
-截止 UTC：2026-12-12T11:04:59.265612+00:00
+截止 UTC：2026-12-13T02:48:18.520704+00:00
 
 运行状态：ok；90%覆盖率、70%准确率与经济优势均须单独验收。
 
 |期限|正式到期|有效原始报价|报价覆盖率|发行覆盖率|验收|
 |---|---:|---:|---:|---:|---|
-|1h|747|427|57.1619812583668|50.71|COVERAGE_FAILED|
+|1h|748|428|57.219251336898395|50.23|COVERAGE_FAILED|
 |24h|61|30|49.18032786885246|100.0|COVERAGE_FAILED|
 
 所有基准使用同一组正式预测和同一报价；缺失仍进入覆盖率分母。
@@ -54,7 +54,7 @@
   "drawdown_between_checkpoints_unmeasured": true,
   "strategy_rule": "24h first UTC-day forecast; UP long then liquidate, DOWN cash; cash between intervals; stop at first missing or overlapping interval",
   "effective_from_utc": "2026-10-12T00:00:00+00:00",
-  "registered_daily_intervals": 62,
+  "registered_daily_intervals": 63,
   "missing_issuance_days": 0
 }
 
