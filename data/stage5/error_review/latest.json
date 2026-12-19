@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at_utc": "2026-12-19T14:43:48.364016+00:00",
+  "generated_at_utc": "2026-12-19T19:03:55.389629+00:00",
   "source": "Immutable DOGE V4.2 registered forecasts + official scored ticker and independent confirmed-1m scores",
   "study_effective_from_utc": "2026-10-12T00:00:00+00:00",
   "track_definitions": {
     "original_ticker": "only genuine quote in [target,target+25m]",
     "confirmed_1m_close": "separate first fully confirmed minute close after target, never exact quote"
   },
-  "registered": 1708,
-  "original_quote_score_rows": 1683,
+  "registered": 1712,
+  "original_quote_score_rows": 1686,
   "source_sha256": {
-    "forecast_registry": "dfe6901bcd6abfa70618561a360056b1eae2fef3e0907233f5b0ccbdcc406868",
-    "original_quote_scores": "77c3a465cb08883aba97f62a89fb63f5bec4b0522aebb0f09afa5a8f727e311b",
-    "independent_minute_scores": "44bac6f3db7c14216bbf0f9cf6e152f6187d43e85c512cc3125c7dcb3127c753"
+    "forecast_registry": "4b2af0885753484ede1dac6d29ca7c6e926a01b7204fcfb1ae70d020097ecf5b",
+    "original_quote_scores": "7e666022e6b2c8056513b524273b8d6f3ea7e20d74307c038a593127e2b42224",
+    "independent_minute_scores": "5a0658641e8d9a37a7ce00b32d1b0d5c3fd5edc4d05fd674fdb416c409cdd8f1"
   },
-  "independent_minute_score_rows": 1608,
+  "independent_minute_score_rows": 1611,
   "cohort_statistics": {
     "original_ticker_1h_pre_freeze_diagnostic": {
       "registered": 21,
@@ -41,21 +41,21 @@
       }
     },
     "original_ticker_1h_preregistered_forward": {
-      "registered": 795,
-      "scored": 449,
-      "correct": 252,
+      "registered": 797,
+      "scored": 450,
+      "correct": 253,
       "wrong": 197,
-      "unscorable": 345,
+      "unscorable": 346,
       "pending": 1,
       "awaiting_or_overdue": 0,
-      "accuracy_pct": 56.12,
+      "accuracy_pct": 56.22,
       "by_prediction_direction": {
         "UP": {
           "scored": 214,
           "wrong": 93
         },
         "DOWN": {
-          "scored": 235,
+          "scored": 236,
           "wrong": 104
         }
       },
@@ -90,17 +90,17 @@
       }
     },
     "original_ticker_24h_preregistered_forward": {
-      "registered": 795,
-      "scored": 399,
-      "correct": 212,
+      "registered": 797,
+      "scored": 400,
+      "correct": 213,
       "wrong": 187,
       "unscorable": 384,
-      "pending": 12,
+      "pending": 13,
       "awaiting_or_overdue": 0,
-      "accuracy_pct": 53.13,
+      "accuracy_pct": 53.25,
       "by_prediction_direction": {
         "UP": {
-          "scored": 253,
+          "scored": 254,
           "wrong": 136
         },
         "DOWN": {
@@ -231,21 +231,21 @@
       }
     },
     "confirmed_1m_close_1h_preregistered_forward": {
-      "registered": 795,
-      "scored": 786,
-      "correct": 438,
+      "registered": 797,
+      "scored": 788,
+      "correct": 440,
       "wrong": 348,
       "unscorable": 0,
       "pending": 1,
       "awaiting_or_overdue": 8,
-      "accuracy_pct": 55.73,
+      "accuracy_pct": 55.84,
       "by_prediction_direction": {
         "UP": {
-          "scored": 390,
+          "scored": 391,
           "wrong": 169
         },
         "DOWN": {
-          "scored": 396,
+          "scored": 397,
           "wrong": 179
         }
       },
@@ -280,17 +280,17 @@
       }
     },
     "confirmed_1m_close_24h_preregistered_forward": {
-      "registered": 795,
-      "scored": 780,
-      "correct": 419,
+      "registered": 797,
+      "scored": 781,
+      "correct": 420,
       "wrong": 361,
       "unscorable": 0,
-      "pending": 12,
+      "pending": 13,
       "awaiting_or_overdue": 3,
-      "accuracy_pct": 53.72,
+      "accuracy_pct": 53.78,
       "by_prediction_direction": {
         "UP": {
-          "scored": 463,
+          "scored": 464,
           "wrong": 243
         },
         "DOWN": {
@@ -391,51 +391,6 @@
     }
   },
   "errors_and_coverage_examples": [
-    {
-      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1797490800000_24h",
-      "cohort": "preregistered_forward",
-      "track": "original_ticker",
-      "horizon_hours": 24,
-      "issued_at_utc": "2026-12-17T08:32:42.489069+00:00",
-      "target_utc": "2026-12-18T08:32:42.489069+00:00",
-      "predicted_direction": "DOWN",
-      "outcome_direction": "UP",
-      "status": "scored",
-      "category": "direction_wrong",
-      "explanatory_factors": [
-        "doge_outperformed_btc"
-      ],
-      "context": {
-        "state": "retrospective_association_only",
-        "bar_anchor_ms": 1797490800000,
-        "bar_target_ms": 1797577200000,
-        "historical_retrieval_is_not_proof_of_real_time_availability": true,
-        "returns_pct": {
-          "BTC-USDT": -0.8691,
-          "ETH-USDT": 1.73,
-          "DOGE-USDT": 0.7891
-        },
-        "anchor_first_seen_after_issue": false,
-        "outcome_first_seen_after_target": false,
-        "ex_ante_market_features_verified": false,
-        "source_first_seen_utc_by_symbol": {
-          "BTC-USDT": {
-            "anchor": "2026-12-17T08:03:12.215010+00:00",
-            "target_context": "2026-12-18T08:09:07.671190+00:00"
-          },
-          "ETH-USDT": {
-            "anchor": "2026-12-17T08:03:12.420426+00:00",
-            "target_context": "2026-12-18T08:09:07.830286+00:00"
-          },
-          "DOGE-USDT": {
-            "anchor": "2026-12-17T08:03:11.971900+00:00",
-            "target_context": "2026-12-18T08:09:07.507335+00:00"
-          }
-        }
-      },
-      "classification_certainty": "observed_result_only_no_causal_attribution",
-      "model_revision_authorized": false
-    },
     {
       "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1797498000000_1h",
       "cohort": "preregistered_forward",
@@ -1374,6 +1329,24 @@
       "context": null,
       "classification_certainty": "observed_result_only_no_causal_attribution",
       "model_revision_authorized": false
+    },
+    {
+      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1797688800000_1h",
+      "cohort": "preregistered_forward",
+      "track": "original_ticker",
+      "horizon_hours": 1,
+      "issued_at_utc": "2026-12-19T15:20:27.593844+00:00",
+      "target_utc": "2026-12-19T16:20:27.593844+00:00",
+      "predicted_direction": "UP",
+      "outcome_direction": null,
+      "status": "unscorable",
+      "category": "observation_coverage_failure",
+      "explanatory_factors": [
+        "target_ticker_not_observed_within_25min"
+      ],
+      "context": null,
+      "classification_certainty": "observed_result_only_no_causal_attribution",
+      "model_revision_authorized": false
     }
   ],
   "minute_wrong_diagnostic_examples": [
@@ -1925,24 +1898,6 @@
   ],
   "24h_watch": [
     {
-      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1797602400000_24h",
-      "issued_at_utc": "2026-12-18T15:01:59.410033+00:00",
-      "target_utc": "2026-12-19T15:01:59.410033+00:00",
-      "original_direction": "UP",
-      "reference_price": 0.04627,
-      "status": "pending",
-      "do_not_change_original_forecast": true
-    },
-    {
-      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1797620400000_24h",
-      "issued_at_utc": "2026-12-18T20:28:40.474579+00:00",
-      "target_utc": "2026-12-19T20:28:40.474579+00:00",
-      "original_direction": "DOWN",
-      "reference_price": 0.04748,
-      "status": "pending",
-      "do_not_change_original_forecast": true
-    },
-    {
       "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1797624000000_24h",
       "issued_at_utc": "2026-12-18T21:30:04.446002+00:00",
       "target_utc": "2026-12-19T21:30:04.446002+00:00",
@@ -2029,6 +1984,24 @@
       "target_utc": "2026-12-20T14:20:20.213076+00:00",
       "original_direction": "DOWN",
       "reference_price": 0.0501,
+      "status": "pending",
+      "do_not_change_original_forecast": true
+    },
+    {
+      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1797688800000_24h",
+      "issued_at_utc": "2026-12-19T15:20:27.593844+00:00",
+      "target_utc": "2026-12-20T15:20:27.593844+00:00",
+      "original_direction": "DOWN",
+      "reference_price": 0.05005,
+      "status": "pending",
+      "do_not_change_original_forecast": true
+    },
+    {
+      "forecast_id": "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1797699600000_24h",
+      "issued_at_utc": "2026-12-19T18:39:54.738565+00:00",
+      "target_utc": "2026-12-20T18:39:54.738565+00:00",
+      "original_direction": "DOWN",
+      "reference_price": 0.04953,
       "status": "pending",
       "do_not_change_original_forecast": true
     }
