@@ -1,10 +1,11 @@
 {
   "schema_version": 4,
-  "audited_at_utc": "2026-12-20T19:17:18.724632+00:00",
+  "audited_at_utc": "2026-12-20T19:25:41.777762+00:00",
   "status": "blocked",
   "critical_failures": [
-    "market",
-    "whale_confirmed_blocks"
+    "macro",
+    "whale_confirmed_blocks",
+    "stage4_macro_policy_csv_quality"
   ],
   "optional_source_warnings": [
     "whale_sse_optional",
@@ -21,9 +22,8 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 4.869,
-      "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 4.87 h"
+      "age_hours": 0.135,
+      "state": "ok"
     },
     "onchain": {
       "source_file": "data/onchain/latest.json",
@@ -31,7 +31,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 12.625,
+      "age_hours": 12.765,
       "state": "ok"
     },
     "liquidations_okx": {
@@ -40,7 +40,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 0.006,
+      "age_hours": 0.146,
       "raw_evidence_files_verified": 2,
       "observation_window_complete": true,
       "state": "ok_coverage_limited"
@@ -51,7 +51,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 0.013,
+      "age_hours": 0.153,
       "raw_evidence_files_verified": 6,
       "state": "ok"
     },
@@ -61,7 +61,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 19.294,
+      "age_hours": 19.434,
       "state": "ok"
     },
     "macro": {
@@ -69,9 +69,9 @@
       "age_limit_hours": 48,
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
-      "source_status": "ok",
-      "age_hours": 9.686,
-      "state": "ok"
+      "source_status": "error",
+      "state": "stale_or_failed",
+      "error": "status=error"
     },
     "whale_sse_optional": {
       "source_file": "data/whales/latest.json",
@@ -79,9 +79,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1595.216,
+      "age_hours": 1595.355,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1595.22 h"
+      "error": "stale/clock-skewed: 1595.36 h"
     },
     "whale_confirmed_blocks": {
       "source_file": "data/whales_blocks/latest.json",
@@ -89,7 +89,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1.26,
+      "age_hours": 1.399,
       "state": "stale_or_failed",
       "error": "whale block scanner unfinished or error"
     },
@@ -99,9 +99,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1601.22,
+      "age_hours": 1601.36,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1601.22 h"
+      "error": "stale/clock-skewed: 1601.36 h"
     },
     "okx_por_balances_optional": {
       "source_file": "data/okx_address_balances/latest.json",
@@ -109,9 +109,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1595.663,
+      "age_hours": 1595.803,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1595.66 h"
+      "error": "stale/clock-skewed: 1595.8 h"
     },
     "bybit_liquidations_optional": {
       "source_file": "data/bybit_liquidations/latest.json",
@@ -119,9 +119,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1595.215,
+      "age_hours": 1595.355,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1595.22 h"
+      "error": "stale/clock-skewed: 1595.36 h"
     },
     "binance_liquidations_optional": {
       "source_file": "data/binance_liquidations/latest.json",
@@ -129,14 +129,14 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1595.215,
+      "age_hours": 1595.355,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1595.22 h"
+      "error": "stale/clock-skewed: 1595.35 h"
     },
     "hourly_research": {
       "state": "stale_or_failed",
       "required": false,
-      "error": "hourly incomplete/stale 4.29 h"
+      "error": "hourly incomplete/stale 4.43 h"
     },
     "stage2_csv_quality": {
       "state": "ok",
@@ -853,26 +853,13 @@
       "required": true
     },
     "stage4_macro_policy_csv_quality": {
-      "state": "ok",
+      "state": "stale_or_failed",
       "checks": {
         "fred_macro": {
-          "rows": 34545,
-          "series": {
-            "CPIAUCSL": 958,
-            "CPILFESL": 838,
-            "DFEDTARL": 6578,
-            "DFEDTARU": 6578,
-            "DGS10": 16225,
-            "PAYEMS": 1055,
-            "PPIACO": 1367,
-            "UNRATE": 946
-          },
-          "revisions": 16,
-          "duplicates": 0,
-          "historic_observations_first_seen_after_observation": 34465,
-          "historical_release_vintages_verified": false,
-          "observation_dates_as_publication_dates_allowed": false,
-          "state": "ok"
+          "state": "invalid",
+          "issues": [
+            "ValueError: FRED status not ok"
+          ]
         },
         "fed_bls_policy_calendar": {
           "rows": 87,
@@ -903,7 +890,9 @@
           "state": "ok"
         }
       },
-      "failed_sources": [],
+      "failed_sources": [
+        "fred_macro"
+      ],
       "required": true
     }
   },
