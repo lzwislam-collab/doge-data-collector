@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "status": "ok",
-  "evaluated_utc": "2026-12-21T02:29:07.840937+00:00",
+  "evaluated_utc": "2026-12-21T05:55:43.481172+00:00",
   "rule_version": "V4.2_scoring_only_v1",
   "legacy_watch_rows_unmodified": true,
   "horizon": "event candle START >= issued_at + 1h AND < issued_at + 12h; evaluate only after each eligible candle closes",
   "score_window_lead_min_hours": 1,
   "alarm_cooldown_hours": 12,
   "event_cluster_hours": 12,
-  "registered": 620,
+  "registered": 621,
   "scored": [
     {
       "watch_id": "shock_watch_rule_frozen_20261011_v1_1791680400000",
@@ -6769,19 +6769,31 @@
       "alert": false,
       "realized_event": false,
       "event_starts_utc": []
-    }
-  ],
-  "pending": [
+    },
     {
       "watch_id": "shock_watch_rule_frozen_20261011_v1_1797775200000",
-      "reason": "awaiting complete forward target candle",
-      "last_required_utc": "2026-12-21T03:00:00+00:00"
+      "issued_at_utc": "2026-12-20T15:05:35.653435+00:00",
+      "signal_hour_start_utc": "2026-12-20T14:00:00+00:00",
+      "target_first_hour_start_utc": "2026-12-20T17:00:00+00:00",
+      "target_end_exclusive_hour_start_utc": "2026-12-21T04:00:00+00:00",
+      "last_hour_required_utc": "2026-12-21T03:00:00+00:00",
+      "alert": true,
+      "realized_event": false,
+      "event_starts_utc": []
     },
     {
       "watch_id": "shock_watch_rule_frozen_20261011_v1_1797778800000",
-      "reason": "awaiting complete forward target candle",
-      "last_required_utc": "2026-12-21T04:00:00+00:00"
-    },
+      "issued_at_utc": "2026-12-20T16:22:52.234017+00:00",
+      "signal_hour_start_utc": "2026-12-20T15:00:00+00:00",
+      "target_first_hour_start_utc": "2026-12-20T18:00:00+00:00",
+      "target_end_exclusive_hour_start_utc": "2026-12-21T05:00:00+00:00",
+      "last_hour_required_utc": "2026-12-21T04:00:00+00:00",
+      "alert": false,
+      "realized_event": false,
+      "event_starts_utc": []
+    }
+  ],
+  "pending": [
     {
       "watch_id": "shock_watch_rule_frozen_20261011_v1_1797789600000",
       "reason": "awaiting complete forward target candle",
@@ -6801,18 +6813,23 @@
       "watch_id": "shock_watch_rule_frozen_20261011_v1_1797814800000",
       "reason": "awaiting complete forward target candle",
       "last_required_utc": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "watch_id": "shock_watch_rule_frozen_20261011_v1_1797825600000",
+      "reason": "awaiting complete forward target candle",
+      "last_required_utc": "2026-12-21T17:00:00+00:00"
     }
   ],
   "quarantined": [],
-  "scored_count": 614,
-  "pending_count": 6,
+  "scored_count": 616,
+  "pending_count": 5,
   "quarantined_count": 0,
-  "active_alerts": 5,
+  "active_alerts": 6,
   "cooldown_suppressed_alert_ids": [
     "shock_watch_rule_frozen_20261011_v1_1794690000000"
   ],
   "true_matched_alerts": 0,
-  "false_alerts": 5,
+  "false_alerts": 6,
   "matched_event_lead_hours": [],
   "alert_precision_pct": 0.0,
   "eligible_clustered_events": 0,
