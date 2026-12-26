@@ -1,8 +1,9 @@
 {
   "schema_version": 4,
-  "audited_at_utc": "2026-12-26T10:24:03.997737+00:00",
+  "audited_at_utc": "2026-12-26T11:55:31.116555+00:00",
   "status": "blocked",
   "critical_failures": [
+    "liquidations_okx",
     "whale_confirmed_blocks"
   ],
   "optional_source_warnings": [
@@ -19,7 +20,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 0.62,
+      "age_hours": 2.144,
       "state": "ok"
     },
     "onchain": {
@@ -28,7 +29,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 2.974,
+      "age_hours": 4.498,
       "state": "ok"
     },
     "liquidations_okx": {
@@ -37,10 +38,9 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 2.962,
-      "raw_evidence_files_verified": 2,
-      "observation_window_complete": true,
-      "state": "ok_coverage_limited"
+      "age_hours": 4.486,
+      "state": "stale_or_failed",
+      "error": "stale/clock-skewed: 4.49 h"
     },
     "liquidity": {
       "source_file": "data/liquidity/latest.json",
@@ -48,7 +48,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 0.641,
+      "age_hours": 2.165,
       "raw_evidence_files_verified": 6,
       "state": "ok"
     },
@@ -58,7 +58,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 8.662,
+      "age_hours": 0.005,
       "state": "ok"
     },
     "macro": {
@@ -67,7 +67,7 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 0.01,
+      "age_hours": 1.534,
       "state": "ok"
     },
     "whale_sse_optional": {
@@ -76,9 +76,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1730.328,
+      "age_hours": 1731.852,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1730.33 h"
+      "error": "stale/clock-skewed: 1731.85 h"
     },
     "whale_confirmed_blocks": {
       "source_file": "data/whales_blocks/latest.json",
@@ -86,9 +86,9 @@
       "required": true,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 2.367,
+      "age_hours": 3.891,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 2.37 h"
+      "error": "stale/clock-skewed: 3.89 h"
     },
     "onchain_daily_activity": {
       "source_file": "data/onchain/metrics_latest.json",
@@ -96,9 +96,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1736.333,
+      "age_hours": 1737.857,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1736.33 h"
+      "error": "stale/clock-skewed: 1737.86 h"
     },
     "okx_por_balances_optional": {
       "source_file": "data/okx_address_balances/latest.json",
@@ -106,9 +106,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "ok",
-      "age_hours": 1730.776,
+      "age_hours": 1732.3,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1730.78 h"
+      "error": "stale/clock-skewed: 1732.3 h"
     },
     "bybit_liquidations_optional": {
       "source_file": "data/bybit_liquidations/latest.json",
@@ -116,9 +116,9 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1730.328,
+      "age_hours": 1731.852,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1730.33 h"
+      "error": "stale/clock-skewed: 1731.85 h"
     },
     "binance_liquidations_optional": {
       "source_file": "data/binance_liquidations/latest.json",
@@ -126,14 +126,14 @@
       "required": false,
       "coverage_note": "Source health only: NOT proof of completeness, entity labels or causal predictive power",
       "source_status": "partial",
-      "age_hours": 1730.328,
+      "age_hours": 1731.852,
       "state": "stale_or_failed",
-      "error": "stale/clock-skewed: 1730.33 h"
+      "error": "stale/clock-skewed: 1731.85 h"
     },
     "hourly_research": {
       "state": "ok_coverage_limited",
-      "last_candle_utc": "2026-12-26T09:00:00+00:00",
-      "candle_start_age_hours": 1.401,
+      "last_candle_utc": "2026-12-26T10:00:00+00:00",
+      "candle_start_age_hours": 1.925,
       "historical_backfill_complete": true,
       "required": false
     },
