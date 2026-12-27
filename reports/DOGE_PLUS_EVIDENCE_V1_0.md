@@ -4,8 +4,8 @@
 
 独立版本：DOGE_PLUS_EVIDENCE_V1_0_20261012；系统登记：registered_evidence_only；数据：data/plus_evidence_v1_0。
 旧SPOT_PLUS_v0.1、V1诊断、冻结V2及预发行补充记录分别保留。旧收益/胜率不升级或合并为本版本成绩。
-报告统一观察时点UTC：2026-12-27T13:49:05.487476+00:00；各来源原始截止仍分别列示。
-来源版本清单：[data/plus_evidence_v1_0/sources/manifests/20261227T134907001928Z_6745e8ce7bb84336a24e64a32ac4d3fd.json](../data/plus_evidence_v1_0/sources/manifests/20261227T134907001928Z_6745e8ce7bb84336a24e64a32ac4d3fd.json)。
+报告统一观察时点UTC：2026-12-27T15:20:18.288246+00:00；各来源原始截止仍分别列示。
+来源版本清单：[data/plus_evidence_v1_0/sources/manifests/20261227T152020230178Z_273f17df591b428389e8342b454c3758.json](../data/plus_evidence_v1_0/sources/manifests/20261227T152020230178Z_273f17df591b428389e8342b454c3758.json)。
 外部保留验证：NOT_CONFIGURED；independent_retention_verified=False。
 公开后盘口采样：blocked；错误：ValueError: forecast evidence changed。
 
