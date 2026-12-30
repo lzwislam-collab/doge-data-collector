@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "audited_at_utc": "2026-12-30T06:35:53.103460+00:00",
-  "input_head": "f7e51cfe0d9bb4496b09992b0c0526481b559e6f",
+  "audited_at_utc": "2026-12-30T06:47:36.285071+00:00",
+  "input_head": "17f218e3dda9ad8d2528f99c067698be27047272",
   "scope": "supplementary strict P0 operational monitor; does not replace frozen V2 scores",
   "frozen_protocol_id": "DOGE_FORWARD_RAW_QUOTE_BOUND_V2_20261012_0200",
   "frozen_implementation_verified": true,
   "official_frozen_v2_issuance": {
     "1h": {
-      "expected": 1900,
-      "issued": 903,
+      "expected": 1901,
+      "issued": 904,
       "missing": 997,
-      "coverage_pct": 47.526315789473685,
+      "coverage_pct": 47.55391899000526,
       "window_minutes": 45
     },
     "24h": {
@@ -25,27 +25,10 @@
   "rolling_7d": {
     "1h": {
       "expected": 168,
-      "issued": 69,
-      "missing": 99,
-      "coverage_pct": 41.07142857142857,
+      "issued": 70,
+      "missing": 98,
+      "coverage_pct": 41.666666666666664,
       "slots": [
-        {
-          "slot_start_utc": "2026-12-23T06:00:00+00:00",
-          "deadline_utc": "2026-12-23T06:45:00+00:00",
-          "status": "no_issuance",
-          "forecast_ids": [],
-          "run_ids": [
-            51270013817
-          ],
-          "runs": [
-            {
-              "id": 51270013817,
-              "event": "schedule",
-              "conclusion": "cancelled",
-              "created_at": "2026-12-23T06:51:47Z"
-            }
-          ]
-        },
         {
           "slot_start_utc": "2026-12-23T07:00:00+00:00",
           "deadline_utc": "2026-12-23T07:45:00+00:00",
@@ -1931,6 +1914,25 @@
           "forecast_ids": [],
           "run_ids": [],
           "runs": []
+        },
+        {
+          "slot_start_utc": "2026-12-30T06:00:00+00:00",
+          "deadline_utc": "2026-12-30T06:45:00+00:00",
+          "status": "verified_issued",
+          "forecast_ids": [
+            "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1798606800000_1h"
+          ],
+          "run_ids": [
+            52692416888
+          ],
+          "runs": [
+            {
+              "id": 52692416888,
+              "event": "workflow_dispatch",
+              "conclusion": null,
+              "created_at": "2026-12-30T06:10:10Z"
+            }
+          ]
         }
       ],
       "target_due": 69,
@@ -2486,18 +2488,10 @@
   "rolling_30d": {
     "1h": {
       "expected": 720,
-      "issued": 241,
-      "missing": 479,
-      "coverage_pct": 33.47222222222222,
+      "issued": 242,
+      "missing": 478,
+      "coverage_pct": 33.611111111111114,
       "slots": [
-        {
-          "slot_start_utc": "2026-11-30T06:00:00+00:00",
-          "deadline_utc": "2026-11-30T06:45:00+00:00",
-          "status": "no_workflow_run",
-          "forecast_ids": [],
-          "run_ids": [],
-          "runs": []
-        },
         {
           "slot_start_utc": "2026-11-30T07:00:00+00:00",
           "deadline_utc": "2026-11-30T07:45:00+00:00",
@@ -10134,6 +10128,25 @@
           "forecast_ids": [],
           "run_ids": [],
           "runs": []
+        },
+        {
+          "slot_start_utc": "2026-12-30T06:00:00+00:00",
+          "deadline_utc": "2026-12-30T06:45:00+00:00",
+          "status": "verified_issued",
+          "forecast_ids": [
+            "DOGE_DIRECTION_ISSUED_QUOTE_SHADOW_V42_1_1798606800000_1h"
+          ],
+          "run_ids": [
+            52692416888
+          ],
+          "runs": [
+            {
+              "id": 52692416888,
+              "event": "workflow_dispatch",
+              "conclusion": null,
+              "created_at": "2026-12-30T06:10:10Z"
+            }
+          ]
         }
       ],
       "target_due": 241,
@@ -42287,21 +42300,21 @@
       "earliest_utc": "2023-09-28T18:00:00+00:00",
       "last_confirmed_start_utc": "2026-12-30T05:00:00+00:00",
       "missing_hours_between_endpoints": 0,
-      "feature_age_minutes": 35.89
+      "feature_age_minutes": 47.6
     },
     "BTC-USDT": {
       "hours": 28524,
       "earliest_utc": "2023-09-28T18:00:00+00:00",
       "last_confirmed_start_utc": "2026-12-30T05:00:00+00:00",
       "missing_hours_between_endpoints": 0,
-      "feature_age_minutes": 35.89
+      "feature_age_minutes": 47.6
     },
     "ETH-USDT": {
       "hours": 28524,
       "earliest_utc": "2023-09-28T18:00:00+00:00",
       "last_confirmed_start_utc": "2026-12-30T05:00:00+00:00",
       "missing_hours_between_endpoints": 0,
-      "feature_age_minutes": 35.89
+      "feature_age_minutes": 47.6
     }
   },
   "monitor_code_sha256": "e888e184f970c3b400004c5e7f642c91c2467df165cfd02ce7b978a9ad2ea19a",
@@ -42315,12 +42328,6 @@
       "kind": "issuance_coverage_below_90pct",
       "audit_day_utc": "2026-12-30",
       "required_pct": 90
-    },
-    {
-      "horizon": "1h",
-      "kind": "missing_issuance",
-      "slot_start_utc": "2026-12-30T05:00:00+00:00",
-      "status": "no_workflow_run"
     },
     {
       "horizon": "1h",
