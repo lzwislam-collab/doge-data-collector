@@ -1,0 +1,97 @@
+{
+  "schema_version": 4,
+  "status": "ok",
+  "source": "OKX public WS liquidation-orders",
+  "instrument": "DOGE-USDT-SWAP",
+  "endpoint": "wss://ws.okx.com:443/ws/v5/public",
+  "started_at_utc": "2026-12-31T18:01:48.737315+00:00",
+  "ended_at_utc": "2026-12-31T18:09:49.529293+00:00",
+  "listen_seconds": 480.792,
+  "requested_listen_seconds": 480,
+  "required_listen_seconds": 480,
+  "subscribed_seconds": 480.304,
+  "subscription_coverage_pct": 99.9,
+  "window_complete": true,
+  "window_started_at_utc": "2026-12-31T18:01:49.224925+00:00",
+  "window_ended_at_utc": "2026-12-31T18:09:49.529293+00:00",
+  "heartbeat_verified_seconds": 480.304,
+  "heartbeat_interval_seconds": 20,
+  "heartbeat_timeout_seconds": 10,
+  "connections_attempted": 1,
+  "observed_doge_events_in_window": 2,
+  "zero_observation_is_market_total": false,
+  "missing_window_equals_zero": false,
+  "last_doge_event_utc": "2026-12-31T16:29:14.283000+00:00",
+  "last_doge_received_at_utc": "2026-12-31T18:03:59.236425+00:00",
+  "last_doge_values_are_current_window_totals": false,
+  "coverage": "Partial public notification feed; only subscribed windows; NOT market-wide totals",
+  "notional_definition": "sz * contract_doge_per_contract * bkPx; liquidation-account price estimate, NOT market-wide",
+  "historical_backfill": false,
+  "event_rows_total": 381,
+  "contract_doge_per_contract": "1000",
+  "planned_coverage_ceiling_pct": 53.33,
+  "scheduled_interval_minutes": 15,
+  "coverage_is_per_listening_window_only": true,
+  "not_market_wide": true,
+  "event_key_caveat": "Potential collision when timestamp, direction, size and price match; not globally unique",
+  "data_quality": {
+    "subscribed": true,
+    "subscription_ack_count": 1,
+    "messages": 160,
+    "observed_doge_messages": 2,
+    "observed_doge_events": 2,
+    "errors": [],
+    "disconnects": 1,
+    "unexpected_disconnects": 0,
+    "reconnects": 0,
+    "new_events": 2,
+    "duplicate_events": 0,
+    "connections": [
+      {
+        "connected_at_utc": "2026-12-31T18:01:49.118978+00:00",
+        "subscribed_at_utc": "2026-12-31T18:01:49.224925+00:00",
+        "disconnected_at_utc": "2026-12-31T18:09:49.529293+00:00",
+        "close_code": null,
+        "close_reason": "",
+        "subscribed_seconds": 480.304
+      }
+    ],
+    "parse_errors": 0,
+    "heartbeat_pings": 23,
+    "heartbeat_pongs": 23,
+    "late_events": [
+      {
+        "event_key": "1798734553427|sell|long|0.99|0.04612",
+        "event_ts_ms": 1798734553427,
+        "received_at_utc": "2026-12-31T18:03:54.996397+00:00",
+        "delay_seconds": 5681.569,
+        "usable_from_utc": "2026-12-31T18:03:54.996397+00:00",
+        "historical_event_time_feature_allowed": false,
+        "disposition": "late_notification_quarantine_for_event_time_features"
+      },
+      {
+        "event_key": "1798734554283|sell|long|1.48|0.04611",
+        "event_ts_ms": 1798734554283,
+        "received_at_utc": "2026-12-31T18:03:59.236425+00:00",
+        "delay_seconds": 5684.953,
+        "usable_from_utc": "2026-12-31T18:03:59.236425+00:00",
+        "historical_event_time_feature_allowed": false,
+        "disposition": "late_notification_quarantine_for_event_time_features"
+      }
+    ],
+    "first_reception_is_availability": true,
+    "heartbeat_pending_at_end": false
+  },
+  "raw_legacy_packet_verified": false,
+  "raw_evidence_directory": "data/liquidations/raw/20261231T180148-9ef91f3dc394467d95a4d7794b72029f",
+  "raw_evidence": [
+    {
+      "path": "data/liquidations/raw/20261231T180148-9ef91f3dc394467d95a4d7794b72029f/instruments-c7f84bf5f7e7421aaf2484b2242cca90.json",
+      "sha256": "654d2eed9b2ed7dbf2c1a7d42353c21bf3204c93f7eb66f03afa3c80c6239c70"
+    },
+    {
+      "path": "data/liquidations/raw/20261231T180148-9ef91f3dc394467d95a4d7794b72029f/websocket.jsonl",
+      "sha256": "caedeaab3641c7413978466b4c6033c0652df70b82737aec0dd1dc8fcf6c0f89"
+    }
+  ]
+}
